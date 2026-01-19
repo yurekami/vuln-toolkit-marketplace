@@ -1,0 +1,47 @@
+{
+  "name": "vuln-toolkit-marketplace",
+  "owner": {
+    "name": "yurekami"
+  },
+  "metadata": {
+    "description": "Security vulnerability discovery plugins for Claude Code, inspired by Seokchan Yoon's LLM-based bug hunting methodology",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vuln-toolkit",
+      "source": "./plugins/vuln-toolkit",
+      "description": "LLM-based security vulnerability discovery toolkit. Find vulnerabilities, validate findings, bundle source code for analysis, and craft proof-of-concept exploits.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Based on Seokchan Yoon's methodology"
+      },
+      "homepage": "https://ch4n3.kr",
+      "license": "MIT",
+      "keywords": [
+        "security",
+        "vulnerability",
+        "bug-bounty",
+        "pentesting",
+        "code-analysis",
+        "dos",
+        "injection",
+        "poc",
+        "cve"
+      ],
+      "category": "security",
+      "tags": [
+        "security-research",
+        "vulnerability-hunting",
+        "bug-bounty",
+        "penetration-testing"
+      ],
+      "commands": [
+        "./commands/"
+      ],
+      "skills": [
+        "./skills/"
+      ]
+    }
+  ]
+}

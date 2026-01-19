@@ -1,0 +1,20 @@
+{
+  "name": "vuln-toolkit",
+  "description": "LLM-based security vulnerability discovery toolkit inspired by Seokchan Yoon's $2,418 vulnerability finding methodology. Find vulnerabilities, validate findings, bundle source code, and craft PoCs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Based on Seokchan Yoon's methodology"
+  },
+  "repository": "https://github.com/yurekami/vuln-toolkit-marketplace",
+  "keywords": [
+    "security",
+    "vulnerability",
+    "bug-bounty",
+    "pentesting",
+    "code-analysis",
+    "dos",
+    "injection",
+    "poc"
+  ],
+  "license": "MIT"
+}
